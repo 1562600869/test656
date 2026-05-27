@@ -1,0 +1,83 @@
+{
+  "words": [
+    {
+      "word": "食べる",
+      "reading": "たべる",
+      "meaning": "吃",
+      "jlpt": "N5",
+      "example": "毎日ご飯を食べる",
+      "added_at": "2026-05-27T21:07:06.865505",
+      "quiz_count": 4,
+      "correct_count": 4,
+      "wrong_history": []
+    },
+    {
+      "word": "飲む",
+      "reading": "のむ",
+      "meaning": "喝",
+      "jlpt": "N5",
+      "example": "水を飲む",
+      "added_at": "2026-05-27T21:07:16.291795",
+      "quiz_count": 4,
+      "correct_count": 0,
+      "wrong_history": [
+        "2026-05-27T21:11:35.333945",
+        "2026-05-27T21:17:32.409822",
+        "2026-05-27T21:17:50.870568",
+        "2026-05-27T21:17:51.109701"
+      ]
+    },
+    {
+      "word": "走る",
+      "reading": "はしる",
+      "meaning": "跑",
+      "jlpt": "N4",
+      "example": "",
+      "added_at": "2026-05-27T21:07:16.334793",
+      "quiz_count": 0,
+      "correct_count": 0,
+      "wrong_history": []
+    },
+    {
+      "word": "勉強する",
+      "reading": "べんきょうする",
+      "meaning": "学习",
+      "jlpt": "N4",
+      "example": "",
+      "added_at": "2026-05-27T21:07:16.381431",
+      "quiz_count": 0,
+      "correct_count": 0,
+      "wrong_history": []
+    },
+    {
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "看",
+      "jlpt": "N5",
+      "example": "テレビを見る",
+      "added_at": "2026-05-27T21:11:19.651695",
+      "quiz_count": 4,
+      "correct_count": 0,
+      "wrong_history": [
+        "2026-05-27T21:11:34.553743",
+        "2026-05-27T21:12:21.980222",
+        "2026-05-27T21:17:50.917244",
+        "2026-05-27T21:17:51.010927"
+      ]
+    },
+    {
+      "word": "書く",
+      "reading": "かく",
+      "meaning": "写",
+      "jlpt": "N5",
+      "example": "手紙を書く",
+      "added_at": "2026-05-27T21:17:31.812555",
+      "quiz_count": 2,
+      "correct_count": 0,
+      "wrong_history": [
+        "2026-05-27T21:17:51.205862",
+        "2026-05-27T21:17:51.254479"
+      ]
+    }
+  ]
+}
